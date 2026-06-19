@@ -1,0 +1,28 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+#
+# Deploy: Render Dashboard -> New + -> Blueprint -> connect this repo.
+# Render reads this file and creates the service. You will be prompted to
+# enter the two secret values below (they are marked "sync: false" so they
+# are never stored in the repo).
+#
+# Note: do NOT set PORT here. Render injects PORT automatically and the app
+# already reads process.env.PORT, binding on 0.0.0.0 by default.
+services:
+  - type: web
+    name: benefitpath
+    runtime: node
+    plan: free
+    region: oregon # free regions: oregon, ohio, virginia, frankfurt, singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: GROQ_MODEL
+        value: llama-3.3-70b-versatile
+      - key: GROQ_API_KEY
+        sync: false # paste in the Render dashboard
+      - key: MONGODB_URI
+        sync: false # paste in the Render dashboard

@@ -1,0 +1,8 @@
+node_modules/
+.env
+npm-debug.log*
+.DS_Store
+coverage/
+
+# Challenge brief — kept local, not published. Remove this line to include it.
+Challenge_Brief_4_UG_Fix_Systems.pdf

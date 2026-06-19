@@ -1,0 +1,114 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore U.S. benefits and assistance programs that may fit your situation."
+    />
+    <title>BenefitPath | Benefits Navigator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="BenefitPath home">
+        <span class="brand-mark">B</span>
+        <span>BenefitPath</span>
+      </a>
+      <span class="privacy-note">Private, guided screening</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">A clearer path to support</p>
+          <h1>Benefits can be complex.<br /><span>Finding help shouldn’t be.</span></h1>
+          <p class="hero-copy">
+            Answer a few simple questions — plus one follow-up based on your
+            answers — to explore U.S. programs that may fit your situation and
+            learn what to do next.
+          </p>
+          <div class="trust-row">
+            <span>No account required</span>
+            <span>About 2 minutes</span>
+            <span>No eligibility guarantees</span>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <p class="card-kicker">What you’ll receive</p>
+          <ul>
+            <li><strong>Possible programs</strong><span>Relevant support to explore</span></li>
+            <li><strong>Clear reasoning</strong><span>Why each may be a match</span></li>
+            <li><strong>Document checklist</strong><span>What you may need to apply</span></li>
+            <li><strong>Next steps</strong><span>Official places to continue</span></li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="navigator-shell" aria-labelledby="navigator-title">
+        <div class="progress-panel">
+          <p class="step-label" id="step-label">Step 1 of 8</p>
+          <div class="progress-track"><div id="progress-bar"></div></div>
+        </div>
+
+        <div class="chat-panel">
+          <div class="assistant-avatar">B</div>
+          <div class="conversation">
+            <p class="eyebrow">Your benefits guide</p>
+            <h2 id="navigator-title">Let’s start with your age.</h2>
+            <p id="question-help" class="question-help">
+              Age can affect access to programs such as Medicare, Social
+              Security, and student aid.
+            </p>
+            <form id="question-form" novalidate>
+              <div id="answer-control"></div>
+              <p class="field-error" id="field-error" role="alert"></p>
+              <button class="primary-button" type="submit">
+                <span id="button-label">Continue</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="results" class="results" hidden>
+        <div class="results-heading">
+          <p class="eyebrow">Your personalized starting point</p>
+          <h2>Programs you may qualify for</h2>
+          <p id="overview"></p>
+        </div>
+        <div id="program-list" class="program-list"></div>
+        <div class="next-steps-card">
+          <h3>Recommended next steps</h3>
+          <ol id="general-next-steps"></ol>
+        </div>
+        <section id="human-referral" class="human-referral" hidden></section>
+        <p id="disclaimer" class="disclaimer"></p>
+        <button id="start-over" class="secondary-button" type="button">
+          Start a new screening
+        </button>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        BenefitPath provides general information, not legal advice or an
+        official eligibility decision.
+      </p>
+      <a href="https://www.usa.gov/benefits" target="_blank" rel="noreferrer">
+        Browse official benefits at USA.gov
+      </a>
+    </footer>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

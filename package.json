@@ -1,0 +1,21 @@
+{
+  "name": "benefits-navigator",
+  "version": "1.0.0",
+  "description": "AI-powered public benefits navigator using Groq and MongoDB Atlas",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "check": "node --check server.js && node --check src/routes/sessions.js && node --check src/services/groq.js && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "mongoose": "^8.15.1"
+  }
+}
